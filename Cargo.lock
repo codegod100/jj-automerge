@@ -3955,9 +3955,9 @@ dependencies = [
 
 [[package]]
 name = "sapling-renderdag"
-version = "0.4.0"
+version = "0.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "05a04dc1d42a8098f767e1a4c461f07a19fe61e492cba26fef1857866b5f004f"
+checksum = "569cedff204b3f26a95aeb37391f6173000cfd97ff16b24ff45b17e607654c4c"
 dependencies = [
  "bitflags 2.13.2",
  "sapling-small-set",
