@@ -64,7 +64,7 @@ indexmap = { version = "2.14.0", features = ["serde"] }
 indoc = "2.0.7"
 insta = { version = "1.47.2", features = ["filters"] }
 interim = { version = "0.2.1", features = ["chrono_0_4"] }
-itertools = "0.15.0"
+itertools = "0.16.0"
 jsonschema = { version = "0.33.0", default-features = false }
 libc = { version = "0.2.186" }
 maplit = "1.0.2"
@@ -87,7 +87,7 @@ rand_chacha = "0.10.0"
 rayon = "1.12.0"
 ref-cast = "1.0.25"
 regex = "1.12.3"
-rpassword = "7.5.4"
+rpassword = "8.0.0"
 rustix = { version = "1.1.4", features = ["fs"] }
 same-file = "1.0.6"
 sapling-renderdag = "0.4.0"
